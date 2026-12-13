@@ -1,0 +1,23 @@
+name: Publish wiki
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Rebuild www
+        env:
+          DEPLOY_HOOK: ${{ secrets.WWW_DEPLOY_HOOK }}
+        run: curl --fail --silent --show-error --max-time 30 --request POST --output /dev/null "$DEPLOY_HOOK"
+
+      - name: Rebuild wiki
+        if: ${{ !cancelled() }}
+        env:
+          DEPLOY_HOOK: ${{ secrets.WIKI_DEPLOY_HOOK }}
+        run: curl --fail --silent --show-error --max-time 30 --request POST --output /dev/null "$DEPLOY_HOOK"
