@@ -1,6 +1,8 @@
 ---
 title: SQL Injection
 description: What is SQL Injection?
+author: exekit
+github: https://github.com/exekit-org/wiki./blob/main/Penetration%20Testing/Web/SQL%20Injection/index.md
 tags:
   - SQL-Injection
   - Web
