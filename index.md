@@ -1,22 +1,14 @@
 ---
 title: Exekit Wiki
-description: Technical knowledge base for offensive security and penetration testing.
+description: "Pentest reference: how attacks work, how to test for them and how to fix them."
 ---
 
-Exekit Wiki provides structured documentation on offensive security, penetration testing methodologies, vulnerability research, and security engineering.
+Reference pages on penetration testing and security, written to be searched during a test.
 
-## Philosophy
+## Contributing
 
-- **Explore** — learn how the system works first: the protocol, the architecture, the trust boundaries. A technique without its mechanics is just a command.
-- **Exchange** — knowledge gets sharper when others check it. Every page is open to review, corrections, and discussion.
-- **Execute** — understanding should lead to results: a working methodology for authorized testing and concrete steps for defense.
+Something missing or wrong? Every page has an **Edit on GitHub** button. Fixes, additions and new pages all go through a pull request.
 
-## Documentation & Contributions
+## Authorized use only
 
-Contributions are welcome: improve existing pages, submit corrections, publish research findings, or add new documentation through the project's public repositories.
-
-## Scope & Ethics
-
-All methodologies and techniques documented in this wiki are intended strictly for authorized penetration testing, defense, and research.
-
-Never test systems without explicit permission.
+Everything here is for authorized testing, defense and research. Do not test systems you have no written permission to test.
